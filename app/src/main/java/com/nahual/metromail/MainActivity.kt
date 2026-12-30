@@ -41,7 +41,7 @@ fun MetroMailShell() {
     Row(
         modifier = Modifier.fillMaxSize()
     ){
-        //Barra Lateral azul estilo Metro
+//Barra Lateral azul estilo Metro
         Box(
             modifier = Modifier
                 .width(180.dp)
@@ -58,7 +58,7 @@ fun MetroMailShell() {
             )
         }
 
-        //Panel de bandeja de entrada
+//Panel de bandeja de entrada
         Column(
             modifier = Modifier
                 .weight(1f)
