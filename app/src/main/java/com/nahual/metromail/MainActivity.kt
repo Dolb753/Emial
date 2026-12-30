@@ -44,10 +44,19 @@ fun MetroMailShell() {
         //Barra Lateral azul estilo Metro
         Box(
             modifier = Modifier
-                .width(64.dp)
+                .width(180.dp)
                 .fillMaxHeight()
                 .background(MetroBlue)
-        )
+                .statusBarsPadding()
+                .padding(horizontal = 16.dp, vertical = 12.dp)
+        ){
+            Text(
+                text = "Gmail", //El texto gmail tendra que ser remplazado por una variable que identifique que tipo de provedor est ocupando (gmail,outlok,etc)
+                fontSize = 32.sp,
+                fontWeight = FontWeight.Light,
+                color = MetroListBg
+            )
+        }
 
         //Panel de bandeja de entrada
         Column(
